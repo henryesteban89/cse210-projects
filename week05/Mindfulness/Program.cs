@@ -1,11 +1,5 @@
 using System;
 
-/*
- * Exceeding Requirements:
- * 1. Tracks total activities completed during the session.
- * 2. Uses inheritance with a common Activity base class.
- * 3. Includes spinner and countdown animations.
- */
 
 class Program
 {

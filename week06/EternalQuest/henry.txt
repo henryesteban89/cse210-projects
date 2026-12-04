@@ -1,0 +1,4 @@
+400
+SimpleGoal|pray|pray everyday|100|True
+EternalGoal|scriptures|read scriptures|200
+ChecklistGoal|temple|attend to the temple|100|1|3|1000

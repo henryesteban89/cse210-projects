@@ -53,6 +53,8 @@ public class GoalManager
 
     public void LoadGoals(string filename)
     {
+        Console.WriteLine($"Looking for file at:");
+        Console.WriteLine(Path.GetFullPath(filename));
         _goals.Clear();
 
         string[] lines = File.ReadAllLines(filename);
